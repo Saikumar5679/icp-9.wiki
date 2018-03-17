@@ -22,10 +22,17 @@ create the users collections to collect the details of the users in the api incl
 
 ![](https://github.com/Saikumar5679/icp-9/blob/master/Documentation/dbname.JPG)
 
+insert the data in the mongodb using the command shown below 
+
+![](https://github.com/Saikumar5679/icp-9/blob/master/Documentation/insert.JPG)
+
+you can see the inserted data using retrieve file .
+
+![](https://github.com/Saikumar5679/icp-9/blob/master/Documentation/retrieve.JPG)
+
+you can see the uploaded details in the online where we created the users to get the data and we can query them using different attributtes. 
+
 ![](https://github.com/Saikumar5679/icp-9/blob/master/Documentation/dboutput.JPG)
 
 
 
-![](https://github.com/Saikumar5679/icp-9/blob/master/Documentation/insert.JPG)
-
-![](https://github.com/Saikumar5679/icp-9/blob/master/Documentation/retrieve.JPG)
